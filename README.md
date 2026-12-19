@@ -14,34 +14,54 @@
 
 ---
 
-## 👨‍💻 Desenvolvedor Full-Stack
+## 👨‍💻 Resumo profissional
 
 Conduzo projetos de ponta a ponta: levantamento com o cliente, modelagem de banco, back-end, front-end, deploy e manutenção em produção. A maior parte do que construo são sistemas de gestão e plataformas SaaS que entram no dia a dia de empresas reais e não podem parar.
 
-- 🎓 **Formação:** Engenharia de Software (em andamento), Tecnologia em Sistemas para Internet e duas pós-graduações (Inteligência Artificial e Gestão da TI)
 - 💼 **Atuação:** desenvolvimento full-stack como freelancer desde 2026, com mais de 15 anos de experiência em tecnologia, comunicação e gestão
 - 🎯 **Foco:** sistemas de gestão, SaaS e automação
 
 ---
 
-## 🏢 Fundador da [LucianoTECH](https://lucianotech.top)
+## 💼 Experiência
+
+### Fundador e desenvolvedor full-stack · [LucianoTECH](https://lucianotech.top)
+
+*Lagarto, Sergipe · desde 2026*
 
 Sistemas sob medida, do banco de dados ao deploy, para empresas de varejo, serviços, logística, comunicação e mercado imobiliário. Parceiro do **Gestão Zeus**, com dashboards inteligentes integrados ao sistema.
 
----
-
-## 🚀 O que eu faço
-
 - 🏗️ **SaaS multiempresa:** isolamento de dados por empresa, painel de superadmin, planos, assinatura recorrente, MRR/ARR e trilha de auditoria
-- 📊 **BI e painéis gerenciais:** várias lojas e ERPs em uma só tela, curva ABC, mapa de calor, cohort de retenção, comparativo ano contra ano e sugestão de compra
-- 🤖 **Automação e IA:** WhatsApp e Telegram com fila segura, geração de texto e de voz dentro do produto, moderação automática de grupos
+- 📊 **BI e painéis gerenciais:** várias lojas e ERPs em uma só tela, curva ABC, mapa de calor, cohort de retenção, comparativo ano contra ano e sugestão de compra; com consultas em paralelo, telas de painéis de redes de lojas que levavam cerca de 15 s passaram a abrir em cerca de 1 s
+- 🤖 **Automação e IA:** WhatsApp e Telegram com fila segura, geração de texto e de voz dentro do produto, moderação automática de grupos; fluxos no n8n de cobrança e recibo por e-mail e WhatsApp, alertas de contratos a vencer e de sistemas fora do ar
 - 💳 **Pagamentos e conferência fiscal:** cobrança recorrente com verificação de webhook e conferência de cartão e PIX contra o ERP
 - 🔌 **Sistemas legados:** aplicativos desktop em Python que sincronizam um sistema web com softwares que já existem
-- 🔁 **Automação de processos (n8n):** cobrança e recibo por e-mail e WhatsApp (com Pix copia e cola), alertas de contratos a vencer e de sistemas fora do ar
-- ⚡ **Desempenho:** consultas em paralelo e por lote; em painéis de redes de lojas, telas que levavam cerca de 15 s passaram a abrir em cerca de 1 s
+- 🌐 **Sites, portais e SEO:** React ou WordPress sob medida, responsivos, com páginas pré-renderizadas no build, JSON-LD, sitemap, Open Graph, `llms.txt` e `robots.txt` com política por robô, para buscadores e assistentes de IA
 - 📲 **PWA e avisos push:** aplicativos instaláveis no Android, iPhone e desktop, com notificações
-- 🌐 **Sites e portais:** React ou WordPress sob medida, responsivos e com SEO técnico
-- 🔍 **SEO e buscadores de IA:** páginas pré-renderizadas no build, JSON-LD, sitemap, Open Graph, `llms.txt` e `robots.txt` com política por robô
+
+---
+
+## 📦 Produtos próprios no ar
+
+Os repositórios são privados. Os produtos podem ser conhecidos nos sites:
+
+| Produto | Para quem | O que entrega | Tecnologias |
+|---|---|---|---|
+| 🎓 [UiaEdu](https://uiaedu.top) | Professores, reforço escolar e cursos livres | Gestão para quem ensina; app instalável (PWA), verificação em duas etapas, newsletter e WhatsApp para contatos | Laravel, MariaDB |
+| 📻 [UiaRádio](https://www.uiaradio.top) | Emissoras de rádio | Contratos, grade de veiculação, financeiro e recibos; roteiro e voz por IA | PHP, MySQL, Bootstrap |
+| 👓 [Uiaóticas](https://uiaoticas.top) | Óticas | PDV, estoque, ordens de serviço e financeiro; app instalável (PWA) | Laravel, Vue, Inertia, MariaDB |
+| 🔧 [Gestão Automotiva](https://gestaoautomotiva.top) | Oficinas mecânicas | Ordens de serviço, estoque, agenda, financeiro e WhatsApp integrado; planos de assinatura | PHP, MySQL |
+| 📣 [WPZap Pro](https://wpzap.top) | Portais de notícias, agências e social media | Disparos para grupos de WhatsApp e Telegram com texto por IA, fila anti-ban, aprovação antes de enviar e moderação de grupos | PHP, MySQL |
+
+### 🤝 Projetos para clientes
+
+- 📈 Painéis gerenciais e de BI integrados ao Gestão Zeus, para redes varejistas de 2 a 8 lojas
+- 🚚 Painel logístico com controle fiscal de fretes por CT-e
+- 🛡️ Plataforma para associação de proteção veicular: cotas, vistoria, contrato com vigência e portal do associado instalável
+- 🏠 Site e gestão para corretora de imóveis, com CRM de leads, agenda de visitas e assistente de busca
+- 📰 Portal de notícias regional em WordPress (app instalável, avisos push e publicidade) e revista digital com divulgação automática para WhatsApp e Telegram
+
+Portfólio completo em [lucianotech.top/desenvolvimento](https://lucianotech.top/desenvolvimento).
 
 ---
 
@@ -53,7 +73,6 @@ Sistemas sob medida, do banco de dados ao deploy, para empresas de varejo, servi
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
 **Front-end**
 
@@ -62,8 +81,6 @@ Sistemas sob medida, do banco de dados ao deploy, para empresas de varejo, servi
 ![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
@@ -77,13 +94,13 @@ Sistemas sob medida, do banco de dados ao deploy, para empresas de varejo, servi
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
 **Integrações, infraestrutura e ferramentas**
 
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 ![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
@@ -94,38 +111,13 @@ Sistemas sob medida, do banco de dados ao deploy, para empresas de varejo, servi
 
 ---
 
-## 🔒 Padrão em todo projeto
+## 🔒 Boas práticas
 
-- 🛡️ Segurança desde o início: proteção contra XSS, SQL injection, CSRF e IDOR, com consultas parametrizadas
-- 🔐 Verificação em duas etapas (TOTP) com aparelho confiável, cabeçalhos de segurança (CSP, HSTS) e bloqueio de arquivos sensíveis
+- 🛡️ Segurança desde o início: proteção contra XSS, SQL injection, CSRF e IDOR, com consultas parametrizadas; verificação em duas etapas (TOTP) onde o projeto exige
 - ⚖️ Conformidade com a LGPD: consentimento, exportação e anonimização de dados
 - 🏢 Dados isolados por empresa
 - 💾 Backup automatizado de banco e arquivos, verificado e criptografado; código versionado, com changelog
 - 🔄 Deploy automatizado
-
----
-
-## 📦 Produtos no ar
-
-Os repositórios são privados. Os produtos podem ser conhecidos nos sites:
-
-| Produto | O que é |
-|---|---|
-| 🎓 [UiaEdu](https://uiaedu.top) | Gestão para professores, reforço escolar e cursos livres |
-| 📻 [UiaRádio](https://www.uiaradio.top) | Gestão para emissoras de rádio: contratos, grade e financeiro |
-| 👓 [Uiaóticas](https://uiaoticas.top) | Gestão para óticas: PDV, estoque, ordens de serviço e financeiro |
-| 🔧 [Gestão Automotiva](https://gestaoautomotiva.top) | Gestão para oficinas mecânicas, com WhatsApp integrado |
-| 📣 [WPZap Pro](https://wpzap.top) | Automação de disparos para grupos de WhatsApp e Telegram, com texto por IA, fila anti-ban e moderação de grupos |
-
-### 🤝 Projetos para clientes
-
-- 📈 Painéis gerenciais e de BI integrados ao Gestão Zeus, para redes varejistas de 2 a 8 lojas
-- 🚚 Painel logístico com controle fiscal de fretes por CT-e
-- 🛡️ Plataforma para associação de proteção veicular: cotas, vistoria, contrato com vigência e portal do associado instalável
-- 🏠 Site e gestão para corretora de imóveis, com CRM de leads, agenda de visitas e assistente de busca
-- 📰 Portal de notícias regional em WordPress (app instalável, avisos push e publicidade) e revista digital com divulgação automática para WhatsApp e Telegram
-
-Portfólio completo em [lucianotech.top/desenvolvimento](https://lucianotech.top/desenvolvimento).
 
 ---
 
