@@ -37,7 +37,11 @@ Sistemas sob medida, do banco de dados ao deploy, para empresas de varejo, servi
 - 🤖 **Automação e IA:** WhatsApp e Telegram com fila segura, geração de texto e de voz dentro do produto, moderação automática de grupos
 - 💳 **Pagamentos e conferência fiscal:** cobrança recorrente com verificação de webhook e conferência de cartão e PIX contra o ERP
 - 🔌 **Sistemas legados:** aplicativos desktop em Python que sincronizam um sistema web com softwares que já existem
-- 🌐 **Sites e portais:** React ou WordPress sob medida, com SEO técnico (JSON-LD, sitemap e Open Graph)
+- 🔁 **Automação de processos (n8n):** cobrança e recibo por e-mail e WhatsApp (com Pix copia e cola), alertas de contratos a vencer e de sistemas fora do ar
+- ⚡ **Desempenho:** consultas em paralelo e por lote; em painéis de redes de lojas, telas que levavam cerca de 15 s passaram a abrir em cerca de 1 s
+- 📲 **PWA e avisos push:** aplicativos instaláveis no Android, iPhone e desktop, com notificações
+- 🌐 **Sites e portais:** React ou WordPress sob medida, responsivos e com SEO técnico
+- 🔍 **SEO e buscadores de IA:** páginas pré-renderizadas no build, JSON-LD, sitemap, Open Graph, `llms.txt` e `robots.txt` com política por robô
 
 ---
 
@@ -47,10 +51,8 @@ Sistemas sob medida, do banco de dados ao deploy, para empresas de varejo, servi
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Deno](https://img.shields.io/badge/Deno-000000?style=for-the-badge&logo=deno&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
 **Front-end**
@@ -95,9 +97,10 @@ Sistemas sob medida, do banco de dados ao deploy, para empresas de varejo, servi
 ## 🔒 Padrão em todo projeto
 
 - 🛡️ Segurança desde o início: proteção contra XSS, SQL injection, CSRF e IDOR, com consultas parametrizadas
+- 🔐 Verificação em duas etapas (TOTP) com aparelho confiável, cabeçalhos de segurança (CSP, HSTS) e bloqueio de arquivos sensíveis
 - ⚖️ Conformidade com a LGPD: consentimento, exportação e anonimização de dados
 - 🏢 Dados isolados por empresa
-- 💾 Rotinas de backup e código versionado, com changelog
+- 💾 Backup automatizado de banco e arquivos, verificado e criptografado; código versionado, com changelog
 - 🔄 Deploy automatizado
 
 ---
@@ -112,13 +115,15 @@ Os repositórios são privados. Os produtos podem ser conhecidos nos sites:
 | 📻 [UiaRádio](https://www.uiaradio.top) | Gestão para emissoras de rádio: contratos, grade e financeiro |
 | 👓 [Uiaóticas](https://uiaoticas.top) | Gestão para óticas: PDV, estoque, ordens de serviço e financeiro |
 | 🔧 [Gestão Automotiva](https://gestaoautomotiva.top) | Gestão para oficinas mecânicas, com WhatsApp integrado |
-| 🧾 [Gestão+](https://gestaomais.top) | Gestão para MEIs e prestadores de serviço, em PWA |
+| 📣 [WPZap Pro](https://wpzap.top) | Automação de disparos para grupos de WhatsApp e Telegram, com texto por IA, fila anti-ban e moderação de grupos |
 
 ### 🤝 Projetos para clientes
 
-- 📈 Painel gerencial e de BI integrado ao Gestão Zeus para uma rede de 8 lojas
+- 📈 Painéis gerenciais e de BI integrados ao Gestão Zeus, para redes varejistas de 2 a 8 lojas
 - 🚚 Painel logístico com controle fiscal de fretes por CT-e
-- 📰 Revista digital em WordPress com divulgação automática para WhatsApp e Telegram
+- 🛡️ Plataforma para associação de proteção veicular: cotas, vistoria, contrato com vigência e portal do associado instalável
+- 🏠 Site e gestão para corretora de imóveis, com CRM de leads, agenda de visitas e assistente de busca
+- 📰 Portal de notícias regional em WordPress (app instalável, avisos push e publicidade) e revista digital com divulgação automática para WhatsApp e Telegram
 
 Portfólio completo em [lucianotech.top/desenvolvimento](https://lucianotech.top/desenvolvimento).
 
