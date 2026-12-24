@@ -18,7 +18,7 @@ Lagarto, Sergipe, Brasil · Aberto a projetos e oportunidades
 
 Desenvolvedor full-stack e fundador da LucianoTECH, com mais de 15 anos de experiência em tecnologia, comunicação e gestão. Atuo em todo o ciclo de vida de sistemas de gestão e plataformas SaaS: levantamento de requisitos com o cliente, modelagem de dados, back-end, front-end, implantação e sustentação em produção.
 
-Os sistemas que desenvolvo atendem operações reais, que não podem parar, em segmentos como rádio, óticas, oficinas, educação e varejo, com atenção a segurança, conformidade com a LGPD e automação de processos.
+Os sistemas que desenvolvo atendem operações reais, que não podem parar, em segmentos como rádio, óticas, educação e varejo, com atenção a segurança, conformidade com a LGPD e automação de processos.
 
 - **Atuação:** desenvolvimento full-stack autônomo desde 2026
 - **Foco:** sistemas de gestão, plataformas SaaS e automação de processos
@@ -52,7 +52,6 @@ Os repositórios são privados. Os produtos podem ser conhecidos nos sites:
 | [UiaEdu](https://uiaedu.top) | Professores, reforço escolar e cursos livres | Gestão para quem ensina; app instalável (PWA), verificação em duas etapas, newsletter e WhatsApp para contatos | Laravel, MariaDB |
 | [UiaRádio](https://www.uiaradio.top) | Emissoras de rádio | Contratos, grade de veiculação, financeiro e recibos; roteiro e voz por IA | PHP, MySQL, Bootstrap |
 | [Uiaóticas](https://uiaoticas.top) | Óticas | PDV, estoque, ordens de serviço e financeiro; app instalável (PWA) | Laravel, Vue, Inertia, MariaDB |
-| [Gestão Automotiva](https://gestaoautomotiva.top) | Oficinas mecânicas | Ordens de serviço, estoque, agenda, financeiro e WhatsApp integrado; planos de assinatura | PHP, MySQL |
 | [WPZap Pro](https://wpzap.top) | Portais de notícias, agências e social media | Disparos para grupos de WhatsApp e Telegram com texto por IA, fila anti-ban, aprovação antes de enviar e moderação de grupos | PHP, MySQL |
 
 ### Projetos para clientes
